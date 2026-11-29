@@ -28,7 +28,7 @@ func main() {
 	}
 
 	fmt.Println("Активность в течение дня")
-	1
+
 	daySteps := daysteps.DaySteps{
 		Personal: person,
 	}
